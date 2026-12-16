@@ -1,8 +1,8 @@
 {
   "n8n-io/n8n": {
-    "last_release_id": 482925660,
-    "last_tag": "n8n@1.123.109",
-    "last_published_at": "2026-12-15T09:02:34Z"
+    "last_release_id": 484550161,
+    "last_tag": "v2",
+    "last_published_at": "2026-12-16T09:35:34Z"
   },
   "anthropics/claude-code": {
     "last_release_id": 425846009,
